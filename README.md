@@ -1,23 +1,23 @@
-# 🧩 Proyectos Python
+# 🧩 Python Projects
 
-Proyectos personales en Python.
+Personal projects in Python.
 
 ## Sudoku
 
-Juego de Sudoku con interfaz gráfica hecha en **Tkinter**.
+A Sudoku game with a graphical interface built with **Tkinter**.
 
-**Qué hace:**
-- Tablero de 9×9 editable, con los bloques de 3×3 diferenciados por color.
-- Comprueba en tiempo real si hay números repetidos en una fila, columna o bloque, y avisa cuando el sudoku está completo.
-- **Mostrar solución:** resuelve el tablero con un algoritmo de *backtracking*.
-- **Nuevo sudoku:** genera un tablero aleatorio nuevo.
-- **Reiniciar:** vuelve al tablero inicial.
+**Features:**
+- Editable 9×9 board, with the 3×3 boxes shaded in alternating colors.
+- Checks in real time for repeated numbers in a row, column or box, and tells you when the puzzle is complete.
+- **Show solution** ("Mostrar solución"): solves the board using a *backtracking* algorithm.
+- **New sudoku** ("Nuevo sudoku"): generates a new random board.
+- **Reset** ("Reiniciar"): goes back to the starting board.
 
-**Cómo ejecutarlo** (necesitas Python 3 con Tkinter, que viene incluido en la instalación estándar):
+**How to run it** (requires Python 3 with Tkinter, included in the standard installation):
 
 ```bash
 cd Sudoku
 python sudoku.py
 ```
 
-**Tecnologías:** Python · Tkinter
+**Tech:** Python · Tkinter
